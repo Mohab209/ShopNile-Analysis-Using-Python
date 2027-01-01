@@ -13,24 +13,15 @@ ShopNile is a comprehensive data analysis project for a fictional online marketp
 
 ## 📁 Project Structure
 
-```
-ShopNile/
-│
-├── raw_data/
-│   ├── customers_messy.csv
-│   ├── orders_messy.csv
-│   ├── payments_messy.csv
-│   └── products_messy.csv
-│
-├── clean_data/
-│   ├── Customers_Clean.csv
-│   ├── Orders_Clean.csv
-│   ├── Payments_Clean.csv
-│   └── Products_Clean.csv
-│
-├── ShopNile_Cleaning.ipynb   # Data cleaning pipeline
-├── ShopNile_Analysis.py      # Streamlit dashboard
-└── ShopNile_Logo.png
+```text
+├── ShopNile Analysis/
+│   ├── messy_data/                 # raw CSV files
+│   ├── clean_data/                 # cleaned CSV files
+│   ├── ShopNile Cleaning.ipynb     # cleaning pipeline
+│   ├── ShopNile Analysis.py        # Streamlit dashboard
+│   └── ShopNile Logo.png
+├── requirements.txt
+└── README.md
 ```
 
 ---
@@ -53,7 +44,7 @@ The project follows a **Star Schema**:
 
 ---
 
-## 🧹 Data Cleaning — `ShopNile_Cleaning.ipynb`
+## 🧹 Data Cleaning — `ShopNile Cleaning.ipynb`
 
 Key cleaning steps applied to all four raw datasets:
 
@@ -67,7 +58,7 @@ Key cleaning steps applied to all four raw datasets:
 
 ---
 
-## 📊 Dashboard — `ShopNile_Analysis.py`
+## 📊 Dashboard — `ShopNile Analysis.py`
 
 Built with **Streamlit** and **Plotly Express**.
 
@@ -88,7 +79,7 @@ Built with **Streamlit** and **Plotly Express**.
 | Top 10 Products | Bar Chart | Highest-revenue products by name |
 
 ### Interactivity
-- 🔽 **Category Slicer** — filters all charts and KPIs by product category
+- 🔽 **Category Slicer** — filters the KPIs and charts by product category (the category pie always shows all)
 
 ---
 
@@ -106,19 +97,12 @@ Built with **Streamlit** and **Plotly Express**.
 
 ## 🚀 How to Run
 
-**1. Install dependencies**
 ```bash
-pip install streamlit pandas plotly
+pip install -r requirements.txt
+streamlit run "ShopNile Analysis/ShopNile Analysis.py"
 ```
 
-**2. Place the clean CSV files** inside a folder named `clean_data/`
-
-**3. Run the dashboard**
-```bash
-streamlit run ShopNile_Analysis.py
-```
-
-**4. Open your browser and go to** → `http://localhost:8501`
+Then open `http://localhost:8501`. The notebook uses Windows-style paths (`messy_data\\...`); run it from inside `ShopNile Analysis/`.
 
 ---
 
@@ -138,9 +122,8 @@ streamlit run ShopNile_Analysis.py
 | `amount_paid`, `payment_status` | Payments | Payment details |
 
 ---
-## Dashboard URL
-```
-https://shopnile-analysis-using-python-h9bbtrwmjconbq49mfkc8f.streamlit.app
-```
+## Live dashboard
+
+[Open the Streamlit app](https://shopnile-analysis-using-python-h9bbtrwmjconbq49mfkc8f.streamlit.app)
 
 *ShopNile — Data Analysis Portfolio Project*

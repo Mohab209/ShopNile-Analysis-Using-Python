@@ -1,5 +1,7 @@
 # 🛍️ ShopNile — Data Analysis & Business Intelligence Project
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-555555?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-555555?style=flat-square)
+
 > **Your One-Stop Online Marketplace**  
 > A full data pipeline project: from raw messy data to an interactive business dashboard.
 
@@ -126,4 +128,8 @@ Then open `http://localhost:8501`. The notebook uses Windows-style paths (`messy
 
 [Open the Streamlit app](https://shopnile-analysis-using-python-h9bbtrwmjconbq49mfkc8f.streamlit.app)
 
-*ShopNile — Data Analysis Portfolio Project*
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
